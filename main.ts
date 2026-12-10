@@ -14,5 +14,5 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 writeFileSync(
   join(OUTPUT_DIR, 'entry.txt'),
-  "It's just a one-line fix, pushed straight to prod on a Friday at 4:59 PM. The tests are green, the logs are quiet, and my laptop is already closed. What could possibly go wrong?",
+  'Just a one-line fix, pushed straight to prod on a Friday at 4:59 PM. Tests green, logs quiet, laptop already closed. What could possibly go wrong?',
 );
